@@ -1,0 +1,6 @@
+{
+  "name": "Civic Learn",
+  "description": "A calm, textbook-meets-modern civic education platform for India and the United States featuring an AI civic advisor, curated rights scenarios, constitutional articles, life math topics, and state insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
